@@ -53,7 +53,9 @@ The [experimental data folder](./Acquired%20experimental%20data-part_only/) cont
 
 ## Publication status
 
-The manuscript describing this work is currently under review at *Ocean Engineering*.
+This is the first research project our team has shared publicly. We are currently submitting the following manuscript to *Ocean Engineering*.
+
+**Gaussian process-enhanced model predictive control for electrical power maximization of gyroscopic wave energy converters**
 
 ## Contact
 
@@ -118,7 +120,9 @@ To request additional wave tank test videos, ground simulation experiment videos
 
 ## 论文进展
 
-本研究的相关论文已投稿至 *Ocean Engineering*，目前正在审稿中。
+这是我们团队首次公开的研究成果。我们正在向 *Ocean Engineering* 投稿，论文题目如下。
+
+**Gaussian process-enhanced model predictive control for electrical power maximization of gyroscopic wave energy converters**
 
 ## 联系方式
 
