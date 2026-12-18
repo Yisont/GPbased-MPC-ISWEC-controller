@@ -40,3 +40,7 @@ The recordings show the ground simulation experiment under three load conditions
 ## Experimental data
 
 The [experimental data folder](./Acquired%20experimental%20data-part_only/) contains a **subset of the recorded measurements**. Check which test conditions are represented before comparing results across loads.
+## Publication status
+The manuscript describing this work is currently under review at Ocean Engineering.
+## Contact
+To request additional wave tank test videos, ground simulation experiment videos, experimental data, or other supporting materials, please contact us at tfr0427@njust.edu.cn.
