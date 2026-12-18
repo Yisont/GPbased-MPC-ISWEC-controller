@@ -1,6 +1,5 @@
 # GP-based MPC ISWEC Controller
-Our ISWEC prototype won First Prize in the 2023 National College Student Competition on Energy Conservation and Emission Reduction in China.
-This repository brings together design files, simulation footage, and experimental materials for the GP-based model predictive control (MPC) project for the ISWEC prototype.
+Our ISWEC prototype won **First Prize** in the **2023 National College Student Competition on Energy Conservation and Emission Reduction** in China. Following the competition, we focused on refining the control strategy, conducting additional experimental validation, and systematically analyzing the experimental data to ensure the rigor and reproducibility of our findings before submitting the work for publication. This repository brings together design files, simulation footage, and experimental materials for the GP-based model predictive control (MPC) project for the ISWEC prototype.
 
 <p align="center">
   <img src="assets/iswec-wave-tank-245b18f.gif" alt="ISWEC prototype pitching in waves during a wave tank test" width="448">
