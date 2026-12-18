@@ -1,5 +1,5 @@
 # GP-based MPC ISWEC Controller
-
+Our ISWEC prototype won First Prize in the 2023 National College Student Competition on Energy Conservation and Emission Reduction in China.
 This repository brings together design files, simulation footage, and experimental materials for the GP-based model predictive control (MPC) project for the ISWEC prototype.
 
 <p align="center">
