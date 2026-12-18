@@ -1,4 +1,4 @@
-GP-based MPC ISWEC Controller
+# GP-based MPC ISWEC Controller
 
 This repository brings together design files, simulation footage, and experimental materials for the GP-based model predictive control (MPC) project for the ISWEC prototype.
 
@@ -8,21 +8,20 @@ This repository brings together design files, simulation footage, and experiment
   <em>Wave tank test. The prototype pitches in response to incoming waves.</em>
 </p>
 
-Mechanical design
+## Mechanical design
 
 <p align="center">
   <img src="assets/iswec-engineering-drawing.png" alt="ISWEC engineering drawing" width="444">
 </p>
 
-2D engineering drawing (DWG)
+- [2D engineering drawing (DWG)](./2D%20drawing%20of%20the%20ISWEC.dwg)
+- [3D model files (SOLIDWORKS 2021)](./ISWEC%203D%20drawing%20in%20SolidWorks%202021/)
 
-3D model files (SOLIDWORKS 2021)
+## ADAMS simulation
 
-ADAMS simulation
+[View the ADAMS animation (MP4)](./ADAMS%20simulation%20animation%20of%20the%20ISWEC.mp4) to see the simulated motion of the ISWEC.
 
-View the ADAMS animation (MP4) to see the simulated motion of the ISWEC.
-
-Ground simulation experiments
+## Ground simulation experiments
 
 <p align="center">
   <img src="assets/iswec-bench-test-11fc67d.gif" alt="ISWEC prototype rocking on the laboratory test bench beside measurement instruments" width="448">
@@ -32,22 +31,12 @@ Ground simulation experiments
 
 The recordings show the ground simulation experiment under three load conditions.
 
-Load condition
+| Load condition | Experiment recording |
+| --- | --- |
+| Load 1 | [View Load 1 video (MP4)](./Load%201%20for%20ground%20simulation%20experiment.mp4) |
+| Load 2 | [View Load 2 video (MP4)](./Load%202%20for%20ground%20simulation%20experiment.mp4) |
+| Load 3 | [View Load 3 video (MP4)](./Load%203%20for%20ground%20simulation%20experiment.mp4) |
 
-Experiment recording
+## Experimental data
 
-Load 1
-
-View Load 1 video (MP4)
-
-Load 2
-
-View Load 2 video (MP4)
-
-Load 3
-
-View Load 3 video (MP4)
-
-Experimental data
-
-The experimental data folder contains a subset of the recorded measurements. Check which test conditions are represented before comparing results across loads.
+The [experimental data folder](./Acquired%20experimental%20data-part_only/) contains a **subset of the recorded measurements**. Check which test conditions are represented before comparing results across loads.
